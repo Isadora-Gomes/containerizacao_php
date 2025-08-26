@@ -26,9 +26,9 @@ $arr=array( "nome"=>"Isadora","cargo"=>"Trainee", "linkedin"=>"www.linkedin.com/
             
             <div class='info'>
                 <div class='nome-email'>
-                    <label class='nome-acima'>NOME</label>
+                    <label class='nome-acima'>Nome</label>
                     <p id='campo-email'><?php echo $arr["nome"] ?></p>
-                    <label class='nome-acima'>CARGO</label>
+                    <label class='nome-acima'>Cargo</label>
                     <p id='campo-email'><?php echo $arr["cargo"]; ?></p>
                     <label class='nome-acima'>Linkedin</label>
                     <a id="campo-email" href="https://www.linkedin.com/in/isadora-gomes-8b2087313/"><?php echo $arr["linkedin"]; ?></a>
